@@ -27,7 +27,7 @@ No vector database — the whole document is extracted and passed straight
 into Claude's context window per question. Simpler to build and ship;
 handles anything that fits in ~150k tokens (most single datasheets/RFCs).
 V2 adds chunked retrieval (ChromaDB) for multi-document libraries and
-500+ page specs. Full architecture and roadmap: [PROJECT_SPEC.md](PROJECT_SPEC.md).
+500+ page specs.
 
 ```
 PDF upload → pymupdf extracts text page-by-page (core/extractor.py)
@@ -62,7 +62,7 @@ and adjust.
 
 ## Project status
 
-Tracking against `PROJECT_SPEC.md` V1 feature list (F1–F7):
+V1 feature list (F1–F7):
 
 | # | Feature | Status |
 |---|---------|--------|
