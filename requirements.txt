@@ -2,3 +2,7 @@ pymupdf==1.28.0
 anthropic==0.116.0
 python-dotenv==1.2.2
 streamlit==1.59.0
+
+# Dev tooling (not needed at runtime)
+ruff==0.15.22
+pytest==9.1.1

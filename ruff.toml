@@ -1,0 +1,7 @@
+# Ruff — linter + formatter config (run: ruff check .  /  ruff format .)
+target-version = "py310"
+line-length = 100
+
+[lint]
+# E/W: pycodestyle, F: pyflakes, I: import sorting, UP: modernize syntax, B: likely bugs
+select = ["E", "F", "W", "I", "UP", "B"]

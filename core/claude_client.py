@@ -100,6 +100,4 @@ def get_answer(
     Non-streaming convenience wrapper — collects the full answer before
     returning. Useful for tests/scripting; the UI should use stream_answer.
     """
-    return "".join(
-        stream_answer(document_text, user_question, history, doc_name, model)
-    )
+    return "".join(stream_answer(document_text, user_question, history, doc_name, model))

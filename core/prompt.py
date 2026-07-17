@@ -79,8 +79,10 @@ if __name__ == "__main__":
     assert "stm32f4.pdf" in blocks[1]["text"]
 
     msgs = build_messages(
-        history=[{"role": "user", "content": "What's the max voltage?"},
-                  {"role": "assistant", "content": "3.6V (Section 6.1, p.52)"}],
+        history=[
+            {"role": "user", "content": "What's the max voltage?"},
+            {"role": "assistant", "content": "3.6V (Section 6.1, p.52)"},
+        ],
         user_question="What about at -40C?",
     )
     assert msgs[-1] == {"role": "user", "content": "What about at -40C?"}

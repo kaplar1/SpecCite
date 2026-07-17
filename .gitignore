@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
+*.egg-info/
+build/
+dist/
+PROJECT_SPEC.md
+
+# Sample docs are for local dev only — datasheets/RFCs may be large or
+# have redistribution restrictions. Keep the folder, drop the PDFs.
+docs/sample_docs/*.pdf
+!docs/sample_docs/.gitkeep
